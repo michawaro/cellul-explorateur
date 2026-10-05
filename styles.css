@@ -302,7 +302,8 @@ html.fit:not(.handheld) .final-score strong{font-size:52px}
   background:rgba(255,255,255,.86);box-shadow:0 6px 18px rgba(21,49,61,.16);backdrop-filter:blur(10px);
   color:var(--deep);font-size:12.5px;font-weight:800;letter-spacing:-.02em;line-height:1.15;text-align:center
 }
-.yt-dock-logo{display:block;width:70px;height:70px;margin:1px 0 2px;object-fit:contain;filter:drop-shadow(0 2px 3px rgba(21,49,61,.18))}
+.yt-dock-logo{display:block;width:70px;height:70px;margin:1px 0 2px;line-height:0;text-decoration:none;border-radius:50%}
+.yt-dock-logo img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 3px rgba(21,49,61,.18))}
 .yt-dock-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;color:inherit;text-decoration:none;border-radius:999px;padding:2px 4px}
 .yt-dock-link:hover{color:#0a6561}
 .yt-dock-link.is-yt{color:#b91c1c}
