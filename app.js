@@ -972,7 +972,11 @@ function updateCalcScreen(){
   if(s.justEq) expr=s.eqExpr;
   else if(s.tokens.length) expr=s.tokens.map(prettyOp).join(" ")+(s.fresh?"":" "+s.num);
   if(exprEl) exprEl.textContent=expr;
-  if(valEl) valEl.textContent=s.num;
+  if(valEl){
+    const idle=s.fresh&&!s.tokens.length&&!s.justEq&&s.num==="0";
+    valEl.classList.toggle("calc-hint",idle);
+    valEl.textContent=idle?"Tu peux écrire ici au clavier :-)":s.num;
+  }
 }
 function resetCalcState(){
   calcState.tokens=[];
