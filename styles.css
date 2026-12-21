@@ -641,6 +641,19 @@ html.handheld.compact .path-sub,
 html.fit.handheld.compact .path-sub{display:none!important}
 html.handheld .yt-dock{display:none!important}
 
+/* Laisser le bilan lisible en paysage et à côté du raccourci YouTube. */
+html.fit .result-card:has(#recapStructures:not(.hidden)){
+  justify-content:safe center;
+  overflow-y:auto;
+}
+html.fit .result-card:has(#recapStructures:not(.hidden)) .result-hero{flex-shrink:0}
+html.fit .result-card:has(#recapStructures:not(.hidden)) .result-mascot{
+  width:min(32vh,300px);
+  height:min(32vh,300px);
+}
+#recapStructures{flex-shrink:0;max-height:none;line-height:1.35}
+html:not(.handheld) #recapStructures{margin-left:96px}
+
 /* Missions : colonne titre+image | réponses+commentaire, sans saut à la correction */
 .mission-split{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;gap:10px}
 .mission-art{display:flex;flex-direction:column;min-width:0;min-height:0}
