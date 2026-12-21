@@ -2,7 +2,12 @@ const missions=[
  {title:"À l’intérieur de la cellule",sub:"Reconnaître les structures visibles",type:"qcm",question:"Quel élément contient l’information génétique et apparaît souvent comme une zone arrondie dans la cellule ?",options:["Le noyau","Le cytoplasme","La membrane plasmique","La matrice extracellulaire"],answer:0,explain:"Le noyau contient l’essentiel de l’information génétique. La membrane délimite la cellule et le cytoplasme occupe l’espace entre les deux.",image:"illustrations/cellule-elodee-sans-texte.webp",imageCaption:"Représentation d’une cellule végétale d’Élodée",promptArt:"illustrations/pack-questions-celluloscope/01-reflexion-main-menton.webp"},
  {title:"Une cellule chlorophyllienne",sub:"Lire un dessin d’observation",type:"qcm",question:"Quel organite vert réalise la photosynthèse dans cette cellule d’Élodée ?",options:["Le chloroplaste","Le noyau","La paroi","La membrane plasmique"],answer:0,explain:"Les chloroplastes contiennent de la chlorophylle, qui capte la lumière. Ils caractérisent les cellules végétales chlorophylliennes.",image:"illustrations/cellule-elodee-sans-texte.webp",imageCaption:"Représentation d’une cellule végétale d’Élodée",promptArt:"illustrations/pack-questions-celluloscope/02-question-bulle-pensee.webp"},
  {title:"Représentation d’un épithelium",sub:"Changer d’échelle d’organisation",type:"qcm",question:"Quelle définition d’un tissu est la plus juste ?",options:["Un ensemble organisé de cellules associées, avec une matrice extracellulaire éventuelle","Une très grande cellule possédant plusieurs noyaux","Un groupe d’organes ayant exactement la même fonction","Un ensemble de cellules obligatoirement identiques et directement accolées"],answer:0,explain:"Un tissu est un ensemble organisé de cellules. Celles-ci peuvent être séparées ou reliées par une matrice extracellulaire.",image:"illustrations/cellules-epitheliales.webp",course:"Un épithélium est un tissu formé de cellules étroitement serrées et reliées entre elles, formant par exemple la couche de surface de la peau.",promptArt:"illustrations/pack-questions-celluloscope/03-question-ouverte.webp"},
- {title:"Animale ou végétale ?",sub:"Repérer deux différences clés",type:"qcm",question:"Quelles structures sont présentes dans cette cellule d’Élodée mais absentes de la cellule animale ?",options:["La paroi cellulaire et les chloroplastes","Le noyau et le cytoplasme","La membrane plasmique et les mitochondries","Le noyau et la paroi cellulaire"],answer:0,explain:"Cette cellule d’Élodée a une paroi et des chloroplastes. La plupart des cellules des racines ont une paroi, mais pas de chloroplastes.",images:[{src:"illustrations/cellule-elodee-sans-texte.webp",alt:"Cellule végétale chlorophyllienne d’une feuille d’Élodée",scale:1,label:"Végétale (Élodée)"},{src:"illustrations/cellule-animale-buccale.webp",alt:"Cellule animale de muqueuse buccale",scale:.62,label:"Animale"}],promptArt:"illustrations/pack-questions-celluloscope/04-discussion-explication.webp"},
+ {title:"Animale ou végétale ?",sub:"Repérer deux différences clés",type:"qcm",question:"Quelles structures sont présentes dans cette cellule d’Élodée mais absentes de la cellule animale ?",options:["La paroi cellulaire et les chloroplastes","Le noyau et le cytoplasme","La membrane plasmique et les mitochondries","Le noyau et la paroi cellulaire"],answer:0,explain:"Cette cellule d’Élodée a une paroi et des chloroplastes.",
+  note:{
+    title:"Toutes les cellules végétales ont-elles des chloroplastes ?",
+    text:"Non. Les chloroplastes caractérisent les cellules végétales chlorophylliennes. Par exemple, la plupart des cellules des racines ont une paroi, mais pas de chloroplastes."
+  },
+  images:[{src:"illustrations/cellule-elodee-sans-texte.webp",alt:"Cellule végétale chlorophyllienne d’une feuille d’Élodée",scale:1,label:"Végétale (Élodée)"},{src:"illustrations/cellule-animale-buccale.webp",alt:"Cellule animale de muqueuse buccale",scale:.62,label:"Animale"}],promptArt:"illustrations/pack-questions-celluloscope/04-discussion-explication.webp"},
  {title:"Le duel des cellules",sub:"Comparer sans confondre",type:"compare",question:"Quelle proposition compare correctement une bactérie et une cellule de muqueuse buccale ?",options:["La bactérie est généralement bien plus petite et ne possède pas de noyau.","La bactérie est plus petite, mais possède un noyau plus discret.","La cellule buccale est plus petite car elle ne possède pas de paroi."],answer:0,explain:"Les bactéries sont en général bien plus petites que les cellules animales et leur ADN n’est pas enfermé dans un noyau.",image:"illustrations/bacteries-cellule-buccale-v2.webp",promptArt:"illustrations/pack-questions-celluloscope/05-et-si-doigt-leve.webp"},
  {title:"Déroule l’échelle",sub:"Manipuler avant de calculer",type:"scale",question:"Place le segment de 15 µm au début de la cellule, puis tire sur sa poignée jusqu’à l’autre extrémité. Combien de segments entiers entrent dans sa longueur ?",options:["Entre 7 et 8 segments","Entre 5 et 6 segments","Entre 8 et 9 segments","Entre 10 et 11 segments"],answer:0,explain:"On peut placer 7 segments complets, mais pas un huitième : la longueur correspond donc à un peu plus de 7 segments et à moins de 8.",image:"illustrations/elodee-estimation-interactive.webp",scaleReal:15,cellLeft:110/1200,cellSpan:844/1200,segmentCount:7.625,tapeTop:464/645,stretch:true,subject:"cellule d’Élodée",promptArt:"illustrations/pack-questions-celluloscope/01-reflexion-main-menton.webp"},
  {title:"Encadre la taille",sub:"Passer des segments aux micromètres",type:"qcm",question:"Le segment représente 15 µm. La cellule contient entre 7 et 8 segments. Quel intervalle de taille réelle peux-tu prévoir ?",options:["105 µm < taille < 120 µm","7 µm < taille < 8 µm","15 µm < taille < 105 µm","120 µm < taille < 135 µm"],answer:0,explain:"7 × 15 = 105 µm et 8 × 15 = 120 µm. Le résultat précis devra obligatoirement être compris entre ces deux valeurs.",image:"illustrations/elodee-encadrement-tape.webp",calculator:true,promptArt:"illustrations/pack-questions-celluloscope/02-question-bulle-pensee.webp"},
@@ -301,7 +306,8 @@ function image(m){
       const label=img.label?`<figcaption>${img.label}</figcaption>`:"";
       return `<figure class="cell-figure" style="--cell-scale:${scale}"><div class="cell-visual"><img src="${img.src}" alt="${img.alt||"Cellule"}">${label}</div></figure>`;
     }).join("");
-    return `<div class="image-panel image-panel--cells">${figs}</div>`;
+    const note=m.note?'<aside class="cell-note" role="status"></aside>':"";
+    return `<div class="image-panel image-panel--cells">${figs}</div>${note}`;
   }
   if(!m.image) return "";
   const course=m.course?`<p class="course-note">${m.course}</p>`:"";
@@ -439,8 +445,7 @@ function render(){
     wireKeypadKeys();
   }
   if(r.answered){
-    $("#feedback").innerHTML=`<b>${r.ok?"✓ Bien vu !":"✗ Pas tout à fait."}</b> ${m.type==="qcm"?m.explain:r.explain}`;
-    $("#feedback").style.background=r.ok?"#e6faef":"#fff1ed";
+    showFeedback(r.ok,m.type==="qcm"?m.explain:r.explain);
     $("#nextBtn").classList.remove("hidden");
   }
   syncCalc(m);
@@ -835,6 +840,16 @@ function answerCalc(){
   const ok=stepsOk&&numOk(raw,m.answer,m.roundedAnswer);
   finish(ok,(ok?"":`Tu as écrit ${objRaw.trim()||"…"} ÷ ${segRaw.trim()||"…"} × 2 = ${raw.trim()||"…"}. `)+m.explain);
 }
+function showFeedback(ok,text){
+  $("#feedback").innerHTML=`<b>${ok?"✓ Bien vu !":"✗ Pas tout à fait."}</b> ${text}`;
+  $("#feedback").style.background=ok?"#e6faef":"#fff1ed";
+  const note=missions[current].note;
+  if(note){
+    const title=document.createElement("strong");
+    title.textContent=note.title;
+    $(".cell-note").replaceChildren(title,note.text);
+  }
+}
 function finish(ok,text){
   const r=rec(current);
   if(!r.answered){
@@ -851,8 +866,7 @@ function finish(ok,text){
     if(missions[current].type==="formula") r.placed=placedCards();
     if(missions[current].type==="scale"){saveTapeState();lockTape()}
   }
-  $("#feedback").innerHTML=`<b>${ok?"✓ Bien vu !":"✗ Pas tout à fait."}</b> ${text}`;
-  $("#feedback").style.background=ok?"#e6faef":"#fff1ed";
+  showFeedback(ok,text);
   alignFeedback();
   $("#nextBtn").classList.remove("hidden");
   const fwd=$("#nextMission");
